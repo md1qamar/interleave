@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-test/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.interleave/
+.DS_Store
+Thumbs.db
